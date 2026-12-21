@@ -194,7 +194,7 @@ I'm interested in connecting with developers, collaborating on interesting proje
 
 - **GitHub:** https://github.com/aaravbharadwaj01
 - **LinkedIn:** Add your profile URL.
-- **Email:** Add your professional email.
+- **Email:** aaravbharadwaj01@gmail.com
 - **Portfolio:** Coming Soon.
 
 ---
